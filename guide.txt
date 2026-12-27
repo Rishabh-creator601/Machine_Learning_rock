@@ -143,7 +143,7 @@ SVM :
 -  why ||w|| == ||w||^2/2=>  just to make it differentiable 
 -  1/||w||  comes from  
 
-stats , vo anova and chi square chod diya hain
+
 
 
 Ml : GRADIENT BOOSTING and XGBOOST {superb algo just baad me } {much to explore and experiement} {only campusx videos}{ref}
