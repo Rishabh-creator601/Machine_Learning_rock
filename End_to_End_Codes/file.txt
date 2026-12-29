@@ -1,4 +1,4 @@
-1. Checking the missing and unique values
+1. Checking the missing and unique values and 5 number summary 
 2. EDA
 3. Checking skewness and applying a transformation and scaling
 4. Model building with cross-validation
